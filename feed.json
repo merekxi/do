@@ -1,0 +1,17 @@
+{
+    "repositories":  [
+                         {
+                             "url":  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo",
+                             "name":  "DoosTV Sources",
+                             "iconUrl":  null
+                         }
+                     ],
+    "hideExtensionUi":  true,
+    "appName":  "DoosTV",
+    "installAllFromRepos":  true,
+    "plugins":  [
+
+                ],
+    "schemaVersion":  1,
+    "updatedAt":  1797981043254
+}
