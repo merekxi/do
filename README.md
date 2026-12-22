@@ -1,0 +1,3 @@
+# Releases
+
+Static distribution packages.
