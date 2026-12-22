@@ -1,7 +1,7 @@
 {
     "repositories":  [
                          {
-                             "url":  "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/repo",
+                             "url":  "https://raw.githubusercontent.com/merekxi/hub/main/repo",
                              "name":  "DoosTV Sources",
                              "iconUrl":  null
                          }
@@ -13,5 +13,5 @@
 
                 ],
     "schemaVersion":  1,
-    "updatedAt":  1797981043254
+    "updatedAt":  1797983461031
 }
